@@ -5,8 +5,8 @@
 * **Universitate:** Academia de Studii Economice din București (ASE)
 * **Facultate:** Cibernetică, Statistică și Informatică Economică (CSIE)
 * **Disciplina:** Matematică (Anul I)
-* **Student:** [Numele tău]
-* **Profesor coordonator:** [Numele profesorului]
+* **Student:** Dragusin Antonia
+* **Profesor coordonator:** Covei Dragos
 
 ---
 
